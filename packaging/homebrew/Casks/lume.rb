@@ -3,7 +3,7 @@
 # Cask di Lume per il tap GGuidotz/homebrew-tap. Version e sha256 li aggiorna release.sh: non modificarli a mano.
 cask "lume" do
   version "0.1.0"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "6c25fb87a7b824fddbad22a6fdd2dfdf1bd6c262ed5c5cab412e0e6bfcd78c74"
 
   url "https://github.com/GGuidotz/lume/releases/download/v#{version}/Lume-#{version}.dmg"
   name "Lume"
